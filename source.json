@@ -3,8 +3,8 @@
   "site": "housevideo",
   "domain": "housevideo.app",
   "sourceRepository": "DaveHomeAssist/system-by-dave",
-  "sourceCommit": "09d85f6fdaa4afbdb4b22eecd20dc8ed0f64f03e",
+  "sourceCommit": "c837ecd6359a59589ac8d30d9b24fa71178adb8d",
   "cutover": true,
   "files": 143,
-  "artifactSha256": "70b1efc672cf34b8cbafc78394e138c3f2b122a3fe44dd0e184df8e5be542f65"
+  "artifactSha256": "c4b2ff80db58e98a3c8a8a9a769cd55634d6d7c661d430857521837488e3eeda"
 }
